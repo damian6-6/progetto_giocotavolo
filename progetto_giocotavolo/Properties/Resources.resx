@@ -118,7 +118,37 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="dado_n1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\dado n1.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="dado_n2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\dado n2.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="dado_n3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\dado n3.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="dado_n4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\dado n4.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="dado_n5" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\dado n5.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="dado_n6" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\dado n6.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
   <data name="mappagioco" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\mappagioco.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pedina_blu" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\pedina blu.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pedina_gialla" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\pedina gialla.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pedina_rossa" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\pedina rossa.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pedina_verde" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\pedina verde.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
 </root>
