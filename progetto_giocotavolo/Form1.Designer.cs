@@ -92,7 +92,7 @@
             // pct_dado
             // 
             this.pct_dado.Image = global::progetto_giocotavolo.Properties.Resources.dado_n2;
-            this.pct_dado.Location = new System.Drawing.Point(670, 288);
+            this.pct_dado.Location = new System.Drawing.Point(671, 276);
             this.pct_dado.Name = "pct_dado";
             this.pct_dado.Size = new System.Drawing.Size(109, 100);
             this.pct_dado.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -198,6 +198,7 @@
             this.ped_gialla4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.ped_gialla4.TabIndex = 12;
             this.ped_gialla4.TabStop = false;
+            this.ped_gialla4.Click += new System.EventHandler(this.ped_gialla4_Click);
             // 
             // ped_gialla2
             // 
@@ -263,6 +264,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.Color.Moccasin;
             this.ClientSize = new System.Drawing.Size(842, 549);
             this.Controls.Add(this.ped_verde3);
             this.Controls.Add(this.ped_verde2);

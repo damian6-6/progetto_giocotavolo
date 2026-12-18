@@ -31,7 +31,7 @@ namespace progetto_giocotavolo
 
         private void btn_inizia_Click(object sender, EventArgs e)
         {
-            Form1 gioco = new Form1();
+            Form1 gioco = new Form1(squadraScelta);
             gioco.FormClosed += (s, args) => this.Close();
             gioco.Show();
             this.Hide();

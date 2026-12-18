@@ -12,11 +12,14 @@ namespace progetto_giocotavolo
 {
     public partial class Form1 : Form
     {
+        int squadraScelta;
         Random rnd = new Random();
         int dado ;
-        public Form1()
+        public Form1(int ss)
         {
             InitializeComponent();
+
+            squadraScelta = ss;
         }
 
         private void button1_Click(object sender, EventArgs e)
@@ -40,6 +43,7 @@ namespace progetto_giocotavolo
                     pct_dado.Image = Properties.Resources.dado_n5;
                     break;
                 case 6:
+
                     pct_dado.Image = Properties.Resources.dado_n6;
                     break;
 
@@ -47,6 +51,11 @@ namespace progetto_giocotavolo
 
                    
             }
+        }
+
+        private void ped_gialla4_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
